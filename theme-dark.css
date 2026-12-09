@@ -1,0 +1,73 @@
+/* Tema escuro monocromático: interface e solo em escala de cinza; APENAS as frutas permanecem coloridas. */
+body.dark-mode{color-scheme:dark;color:#ededf0!important;background:#0d0d0f!important;filter:none!important}
+body.dark-mode header{background:#151518!important;border-bottom:1px solid #2d2d33!important;color:#f4f4f6!important}
+body.dark-mode header h1{background:#f4f4f6!important;color:#111!important;border:1px solid #d4d4d8!important;text-shadow:none!important}
+body.dark-mode header .stats{color:#f4f4f6!important}
+body.dark-mode main,body.dark-mode .farm-wrap,body.dark-mode aside{color:#e6e6ea!important}
+body.dark-mode .farm-wrap{background:#141417!important;border:1px solid #2e2e34!important;box-shadow:0 4px 16px #0009!important}
+body.dark-mode .card{color:#ededf0!important;background:#151518!important;border:1px solid #2e2e34!important;box-shadow:0 8px 24px #0009!important}
+body.dark-mode .card h3,body.dark-mode .card h4,body.dark-mode .card p,body.dark-mode .card label,body.dark-mode .card small,body.dark-mode .card span,body.dark-mode .card b,body.dark-mode .hint{color:#dcdce0!important}
+body.dark-mode .card .item,body.dark-mode .item,body.dark-mode .item:nth-of-type(3n){color:#ededf0!important;background:#1e1e22!important;border:1px solid #323238!important;border-left:3px solid #90909a!important}
+body.dark-mode .menu-drawer{background:#161619!important;border:1px solid #2f2f35!important}
+body.dark-mode .menu-drawer>summary{color:#f5f5f7!important;background:#232328!important}
+body.dark-mode .menu-drawer .tabs,body.dark-mode .menu-group{background:#17171a!important;border-color:#2e2e34!important}
+body.dark-mode .menu-group-title{color:#a8a8b2!important;border-color:#323238!important}
+body.dark-mode .menu-group button,body.dark-mode button,body.dark-mode .seed,body.dark-mode .quick-nav-bar button{color:#f0f0f3!important;background:#25252a!important;border:1px solid #3e3e46!important;box-shadow:0 1px 3px #0006!important}
+body.dark-mode .menu-group button.on,body.dark-mode button.primary,body.dark-mode .actions .harvest-all-button,body.dark-mode .seed.sel,body.dark-mode .quick-nav-bar button.on{color:#111113!important;background:#e4e4e7!important;border-color:#ffffff!important}
+body.dark-mode button.danger{color:#f5f5f7!important;background:#342628!important;border-color:#684a4e!important}
+body.dark-mode button:disabled{color:#767680!important;background:#1b1b1f!important;border-color:#2b2b31!important}
+body.dark-mode input:not([type=checkbox]):not([type=range]),body.dark-mode select,body.dark-mode textarea{color:#f4f4f6!important;background:#0f0f12!important;border:1px solid #3c3c44!important}
+body.dark-mode input::placeholder,body.dark-mode textarea::placeholder{color:#8e8e98!important}
+body.dark-mode .status,body.dark-mode .chat,body.dark-mode #tab-mp #mpExtra,body.dark-mode .order-status,body.dark-mode .rebirth-boosts,body.dark-mode .rebirth-progress{color:#e6e6ea!important;background:#1b1b1f!important;border-color:#323238!important}
+body.dark-mode .order-status.ready{background:#2c2c32!important;color:#ffffff!important}
+body.dark-mode .order-status.blocked{background:#222226!important;color:#b4b4be!important}
+body.dark-mode #tab-orders>.hint{background:#1d1d21!important;color:#dcdce0!important;border:1px solid #323238!important}
+body.dark-mode .modal-panel,body.dark-mode .tutorial-panel,body.dark-mode .confirm-panel{color:#f0f0f3!important;background:#17171a!important;border:1px solid #3c3c44!important}
+body.dark-mode .confirm-panel p{color:#d4d4dc!important}
+body.dark-mode .modal-close{color:#f0f0f3!important;background:#2a2a30!important}
+body.dark-mode .pill-coins,body.dark-mode .pill-level,body.dark-mode .pill-weather,body.dark-mode .pill-timer,body.dark-mode .pill-market{color:#f4f4f6!important;background:#212126!important;border:1px solid #3e3e46!important}
+body.dark-mode .pill-coins b,body.dark-mode .pill-level b,body.dark-mode #weather,body.dark-mode #nextTimerPill{color:#ffffff!important}
+body.dark-mode .xpbar{background:#26262c!important;border-color:#3f3f48!important}
+body.dark-mode .xpbar i{background:#d4d4dc!important}
+body.dark-mode .host-sales-panel,body.dark-mode .sale-history-entry,body.dark-mode .spotify-panel{color:#ededf0!important;background:#1a1a1e!important;border-color:#323238!important}
+body.dark-mode .sale-history-entry time,body.dark-mode .empty-history{color:#9e9ea8!important}
+body.dark-mode .spotify-actions a{color:#d4d4dc!important}
+body.dark-mode .readonly-note{color:#e4e4e8!important;background:#242429!important;border-color:#44444c!important}
+body.dark-mode .players li,body.dark-mode .player-entry{color:#ededf0!important}
+body.dark-mode .quick-goal{color:#f0f0f3!important;background:#212126!important;border-color:#3e3e46!important}
+body.dark-mode .mission-row{color:#ededf0!important;background:#1e1e22!important;border-color:#323238!important}
+body.dark-mode .mission-group{background:#18181c!important;border-color:#323238!important}
+body.dark-mode .mission-group>summary{color:#f0f0f3!important}
+body.dark-mode .tx-client-box,body.dark-mode .tx-request-card{color:#ededf0!important;background:#1c1c20!important;border-color:#383840!important}
+body.dark-mode .tx-cart-row,body.dark-mode .tx-sell-row,body.dark-mode .egg-odds-row{border-color:#2f2f35!important}
+body.dark-mode .tx-client-status{color:#a8a8b2!important}
+body.dark-mode .tx-request-head time{color:#9898a2!important}
+body.dark-mode .egg-odds-list{background:#131316!important}
+body.dark-mode .egg-orelha-row{color:#e4e4e8!important}
+body.dark-mode .egg-orelha-guaranteed{color:#ffffff!important}
+body.dark-mode .pet-egg-legends{background:#222227!important;border-color:#787882!important}
+body.dark-mode .pet-egg-legends *{color:#f5f5f7!important}
+body.dark-mode .tile-time{background:#09090be0!important;color:#fff!important}
+body.dark-mode .bar{background:#141418!important}
+body.dark-mode .bar i{background:#d4d4dc!important}
+body.dark-mode #gameArea{background:#19191d!important;background-image:none!important;border-color:#4a4a52!important;outline-color:#2c2c32!important}
+body.dark-mode .tile{background:#242429!important;background-image:none!important;border-color:#3a3a42!important;box-shadow:none!important}
+body.dark-mode .tile.ready{border-color:#b4b4be!important;box-shadow:inset 0 0 0 1px #d4d4dc66!important}
+body.dark-mode .tile.keyboard-selected{outline-color:#ffffff!important;box-shadow:inset 0 0 0 2px #a1a1aa!important}
+body.dark-mode .owner{filter:grayscale(1) brightness(1.3)!important}
+body.dark-mode .shop-rarity-tabs button{border-color:#484852!important}
+body.dark-mode .seedbar .hint{color:#b8b8c2!important}
+body.dark-mode .tab.hidden,body.dark-mode .hidden{display:none!important}
+
+/* Únicos elementos coloridos no modo monocromático: as frutas e sementes */
+body.dark-mode .tile .plant,
+body.dark-mode .crop-icon,
+body.dark-mode .custom-seed-pack,
+body.dark-mode #reveal,
+body.dark-mode #reveal *{
+  filter:saturate(1.18) contrast(1.04)!important;
+}
+body.dark-mode .custom-seed-pack{
+  background:#2b2b31!important;
+  border-color:#5a5a64!important;
+}
